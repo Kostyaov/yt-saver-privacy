@@ -2,33 +2,145 @@
 <html lang="uk">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Policy - YouTube Bookmarks Saver</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            line-height: 1.7;
+            color: #333;
+            background: #f8f9fa;
+        }
+        .container {
+            background: white;
+            padding: 50px;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #1a73e8;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        h2 {
+            color: #202124;
+            margin-top: 40px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e8eaed;
+        }
+        .highlight {
+            background: #e8f0fe;
+            padding: 20px;
+            border-left: 4px solid #1a73e8;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        .last-updated {
+            color: #5f6368;
+            font-size: 0.9em;
+            margin-bottom: 30px;
+        }
+        ul {
+            padding-left: 25px;
+        }
+        li {
+            margin: 10px 0;
+        }
+        .contact {
+            background: #f1f3f4;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 40px;
+        }
+        strong {
+            color: #1a73e8;
+        }
+    </style>
 </head>
 <body>
-    <h1>Політика конфіденційності</h1>
-    <p><strong>Оновлено:</strong> 13 листопада 2025</p>
-    
-    <h2>Які дані збираються?</h2>
-    <ul>
-        <li>URL поточного YouTube-відео (для збереження посилання з таймкодом).</li>
-        <li>Метадані відео: назва, канал, опис (з публічної сторінки YouTube).</li>
-        <li>Таймкод (час у секундах) з плеєра.</li>
-        <li>Опис та категорія (введені користувачем).</li>
-    </ul>
-    <p><em>Жодних особистих даних (email, IP, історія переглядів) не збирається.</em></p>
-    
-    <h2>Як дані використовуються?</h2>
-    <p>Дані зберігаються <strong>виключно локально</strong> у вашому браузері (IndexedDB). Вони використовуються тільки для ваших закладок: збереження, пошук, експорт у JSON. Ніякої передачі третім особам чи серверам.</p>
-    
-    <h2>Передача даних</h2>
-    <p>Немає. Усе офлайн, без інтернету. Експорт JSON — тільки для вас.</p>
-    
-    <h2>Безпека</h2>
-    <p>Дані шифруються браузером (IndexedDB). Ми не маємо доступу до них.</p>
-    
-    <h2>Зміни</h2>
-    <p>Оновлення політики публікуватимуться тут. Звертайтеся: [your-email@example.com].</p>
-    
-    <p><em>Цей додаток відповідає Chrome Web Store User Data Policy, включаючи Limited Use requirements.</em></p>
-</body>
-</html>
+    <div class="container">
+        <h1>🔒 Privacy Policy</h1>
+        <h2 style="border:none; margin-top:0;">YouTube Bookmarks Saver</h2>
+        <p class="last-updated"><strong>Last updated:</strong> January 13, 2025</p>
+        
+        <div class="highlight">
+            <strong>TL;DR:</strong> We collect ZERO data. Everything stays on your device. Period.
+        </div>
+
+        <h2>1. Overview</h2>
+        <p>YouTube Bookmarks Saver (the "Extension") is a browser extension designed to help users save and organize YouTube video timestamps for learning purposes. We are deeply committed to protecting your privacy.</p>
+
+        <h2>2. Data Collection Statement</h2>
+        <p><strong>WE DO NOT COLLECT, STORE, TRANSMIT, OR SHARE ANY USER DATA.</strong></p>
+        <p>This is not a marketing statement - it's a technical fact. The Extension has no backend servers, no analytics, no tracking mechanisms, and no data collection infrastructure of any kind.</p>
+
+        <h2>3. What Data is Stored Locally</h2>
+        <p>The Extension stores the following information <strong>exclusively on your device</strong> using Chrome's built-in local storage API:</p>
+        <ul>
+            <li><strong>Bookmarks:</strong> YouTube video URLs, timestamps, titles</li>
+            <li><strong>Your notes:</strong> Personal descriptions and comments you add to bookmarks</li>
+            <li><strong>Collections:</strong> Names and organization of your bookmark collections</li>
+            <li><strong>Settings:</strong> Theme preferences, language settings</li>
+        </ul>
+        <p><strong>This data NEVER leaves your device. It is not synced, uploaded, or transmitted anywhere.</strong></p>
+
+        <h2>4. Browser Permissions Explained</h2>
+        <p>The Extension requests the following permissions, and here's exactly why:</p>
+        
+        <h3>📌 activeTab Permission</h3>
+        <p><strong>Why needed:</strong> To read the current YouTube video URL and get the timestamp when you click "Save Bookmark"</p>
+        <p><strong>What we DON'T do:</strong> Track your browsing, read other tabs, monitor your activity</p>
+
+        <h3>💾 storage Permission</h3>
+        <p><strong>Why needed:</strong> To save your bookmarks locally in your browser</p>
+        <p><strong>What we DON'T do:</strong> Upload to cloud, sync across devices (unless you use Chrome's native sync), access other extensions' data</p>
+
+        <h3>🌐 youtube.com Access</h3>
+        <p><strong>Why needed:</strong> To inject the bookmark button on YouTube video pages and read video metadata</p>
+        <p><strong>What we DON'T do:</strong> Modify video content, block ads, track viewing habits, access other websites</p>
+
+        <h2>5. Third-Party Services</h2>
+        <p>The Extension does NOT use any third-party services including:</p>
+        <ul>
+            <li>❌ No analytics (Google Analytics, etc.)</li>
+            <li>❌ No crash reporting</li>
+            <li>❌ No advertising networks</li>
+            <li>❌ No social media integrations</li>
+            <li>❌ No external APIs or servers</li>
+        </ul>
+
+        <h2>6. Data Sharing</h2>
+        <p><strong>We do not share any data with third parties because we don't have any data to share.</strong></p>
+        <p>The only entity that has access to your bookmarks is YOU, on YOUR device.</p>
+
+        <h2>7. Your Data Rights</h2>
+        <p>You have complete control over your data:</p>
+        <ul>
+            <li><strong>Export:</strong> Download all your bookmarks anytime via the extension</li>
+            <li><strong>Delete:</strong> Remove individual bookmarks or clear all data</li>
+            <li><strong>Uninstall:</strong> Removing the extension deletes all local data automatically</li>
+        </ul>
+
+        <h2>8. Children's Privacy</h2>
+        <p>The Extension does not knowingly collect any information from anyone, including children under 13. Since we collect no data at all, this is inherently compliant with COPPA and similar regulations.</p>
+
+        <h2>9. Chrome Sync</h2>
+        <p>If you have Chrome Sync enabled, Google may sync your locally stored bookmarks across your devices using their infrastructure. This is controlled by your Chrome settings, not by our Extension. Please refer to <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a> for more information.</p>
+
+        <h2>10. Changes to This Policy</h2>
+        <p>If we ever make changes to this policy, we will update the "Last updated" date at the top of this page. We will never reduce privacy protections without clear notice.</p>
+
+        <h2>11. Open Source</h2>
+        <p>Our code is transparent and auditable. You can review exactly what the Extension does by examining the source code in the Chrome Web Store.</p>
+
+        <div class="contact">
+            <h2 style="margin-top:0; border:none;">12. Contact Us</h2>
+            <p>Questions about this privacy policy or the Extension?</p>
+            <p><strong>Email:</strong> kinstintin38@gmail.com</p>
+            <p>We typically respond within 48 hours.</p>
+        </div>
+
+        <hr style="margin: 40px 0; border: none; border-top: 1px solid #e8eaed;"
